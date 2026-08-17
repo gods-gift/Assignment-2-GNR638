@@ -1,0 +1,25 @@
+seed: 42
+
+dataset:
+  path: ../data/train_data
+  batch_size: 32
+  num_workers: 4
+  img_size: 224
+  val_split: 0.2
+
+training:
+  full_epochs: 30
+  fewshot_epochs: 20
+  lr: 0.001
+  weight_decay: 0.0001
+  early_stopping_patience: 5
+  early_stopping_min_delta: 0.0001
+
+models:
+  - resnet50
+  - densenet121
+  - efficientnet_b0
+
+num_classes: 30
+
+output_dir: ./outputs

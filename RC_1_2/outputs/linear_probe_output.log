@@ -1,0 +1,116 @@
+
+======================================================================
+[STAGE] Loading Configuration
+======================================================================
+
+======================================================================
+[STAGE] Setting Random Seed
+======================================================================
+
+======================================================================
+[STAGE] Preparing Device
+======================================================================
+[INFO] Device: cuda
+
+======================================================================
+[STAGE] Loading Dataset
+======================================================================
+Dataset loaded: 5595 train | 1398 val
+[DONE] Dataset Loaded
+
+======================================================================
+[STAGE] Model: resnet50  |  Strategy: linear_probe
+======================================================================
+[STEP] Building Pretrained Model
+[STEP] Computing Model Complexity
+[INFO] Parameters : 23,569,502
+[INFO] MACs       : 4,130,449,438
+[INFO] FLOPs      : 8,260,898,876
+[STEP] Applying freeze strategy: linear_probe
+[LinearProbe] Backbone frozen. Trainable: 61,470 / 23,569,502 (0.3%)
+[INFO] Trainable params: 61,470 (0.3%)
+[STEP] Training
+
+[linear_probe] Starting training  |  epochs=30  lr=0.001  patience=5
+
+[EarlyStopping] No improvement for 1/5 epoch(s).  Best val_loss: 0.6332
+[EarlyStopping] No improvement for 1/5 epoch(s).  Best val_loss: 0.6084
+[EarlyStopping] No improvement for 1/5 epoch(s).  Best val_loss: 0.5355
+[EarlyStopping] No improvement for 1/5 epoch(s).  Best val_loss: 0.5298
+[EarlyStopping] No improvement for 2/5 epoch(s).  Best val_loss: 0.5298
+[EarlyStopping] No improvement for 1/5 epoch(s).  Best val_loss: 0.5066
+[EarlyStopping] No improvement for 2/5 epoch(s).  Best val_loss: 0.5066
+[EarlyStopping] No improvement for 1/5 epoch(s).  Best val_loss: 0.5045
+[EarlyStopping] No improvement for 2/5 epoch(s).  Best val_loss: 0.5045
+[EarlyStopping] Restored best weights (val_loss=0.4999)
+
+[linear_probe] Done  |  Best epoch: 30  |  Early stopped: False
+[DONE] resnet50 [linear_probe] finished
+
+======================================================================
+[STAGE] Model: densenet121  |  Strategy: linear_probe
+======================================================================
+[STEP] Building Pretrained Model
+[STEP] Computing Model Complexity
+[INFO] Parameters : 6,984,606
+[INFO] MACs       : 2,867,614,238
+[INFO] FLOPs      : 5,735,228,476
+[STEP] Applying freeze strategy: linear_probe
+[LinearProbe] Backbone frozen. Trainable: 30,750 / 6,984,606 (0.4%)
+[INFO] Trainable params: 30,750 (0.4%)
+[STEP] Training
+
+[linear_probe] Starting training  |  epochs=30  lr=0.001  patience=5
+
+[EarlyStopping] No improvement for 1/5 epoch(s).  Best val_loss: 0.3984
+[EarlyStopping] No improvement for 1/5 epoch(s).  Best val_loss: 0.3523
+[EarlyStopping] No improvement for 2/5 epoch(s).  Best val_loss: 0.3523
+[EarlyStopping] No improvement for 1/5 epoch(s).  Best val_loss: 0.3367
+[EarlyStopping] No improvement for 1/5 epoch(s).  Best val_loss: 0.3275
+[EarlyStopping] No improvement for 2/5 epoch(s).  Best val_loss: 0.3275
+[EarlyStopping] No improvement for 3/5 epoch(s).  Best val_loss: 0.3275
+[EarlyStopping] No improvement for 4/5 epoch(s).  Best val_loss: 0.3275
+[EarlyStopping] No improvement for 5/5 epoch(s).  Best val_loss: 0.3275
+
+[EarlyStopping] Triggered at epoch 24. Stopping.
+[EarlyStopping] Restored best weights (val_loss=0.3275)
+
+[linear_probe] Done  |  Best epoch: 19  |  Early stopped: True
+[DONE] densenet121 [linear_probe] finished
+
+======================================================================
+[STAGE] Model: efficientnet_b0  |  Strategy: linear_probe
+======================================================================
+[STEP] Building Pretrained Model
+[STEP] Computing Model Complexity
+[INFO] Parameters : 4,045,978
+[INFO] MACs       : 390,865,878
+[INFO] FLOPs      : 781,731,756
+[STEP] Applying freeze strategy: linear_probe
+[LinearProbe] Backbone frozen. Trainable: 38,430 / 4,045,978 (0.9%)
+[INFO] Trainable params: 38,430 (0.9%)
+[STEP] Training
+
+[linear_probe] Starting training  |  epochs=30  lr=0.001  patience=5
+
+[EarlyStopping] No improvement for 1/5 epoch(s).  Best val_loss: 0.5678
+[EarlyStopping] No improvement for 1/5 epoch(s).  Best val_loss: 0.5458
+[EarlyStopping] No improvement for 1/5 epoch(s).  Best val_loss: 0.5228
+[EarlyStopping] No improvement for 2/5 epoch(s).  Best val_loss: 0.5228
+[EarlyStopping] No improvement for 3/5 epoch(s).  Best val_loss: 0.5228
+[EarlyStopping] No improvement for 1/5 epoch(s).  Best val_loss: 0.5095
+[EarlyStopping] No improvement for 2/5 epoch(s).  Best val_loss: 0.5095
+[EarlyStopping] No improvement for 3/5 epoch(s).  Best val_loss: 0.5095
+[EarlyStopping] No improvement for 4/5 epoch(s).  Best val_loss: 0.5095
+[EarlyStopping] No improvement for 5/5 epoch(s).  Best val_loss: 0.5095
+
+[EarlyStopping] Triggered at epoch 26. Stopping.
+[EarlyStopping] Restored best weights (val_loss=0.5095)
+
+[linear_probe] Done  |  Best epoch: 21  |  Early stopped: True
+[DONE] efficientnet_b0 [linear_probe] finished
+
+======================================================================
+[STAGE] All Models Complete
+======================================================================
+[TIME] 1430.09 seconds

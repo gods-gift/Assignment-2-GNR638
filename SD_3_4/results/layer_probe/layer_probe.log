@@ -1,0 +1,24 @@
+
+=================================================================
+ Layer-Wise Feature Probing
+=================================================================
+  Device  : cpu
+  Models  : ['resnet50', 'densenet121', 'efficientnet_b0']
+  Output  : results/layer_probe
+
+[1/5] Building validation split …
+      Val samples : 1386  |  Classes : 30
+    Split  →  train: 5,607  |  val: 1,386  |  classes: 30  (fraction=100%)
+[2/5] Selecting fixed PCA subset …
+      PCA subset  : 900 samples  (30 classes × 30 samples)
+
+─────────────────────────────────────────────────────────────────
+  Model: resnet50
+─────────────────────────────────────────────────────────────────
+  Stages found : 5
+    [0] Stem                    shape=(64, 112, 112)
+    [1] Layer-1 (C2)            shape=(256, 56, 56)
+    [2] Layer-2 (C3)            shape=(512, 28, 28)
+    [3] Layer-3 (C4)            shape=(1024, 14, 14)
+    [4] Layer-4 (C5)            shape=(2048, 7, 7)
+  Extracting train features …

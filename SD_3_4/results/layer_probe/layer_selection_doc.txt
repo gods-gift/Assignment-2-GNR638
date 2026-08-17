@@ -1,0 +1,88 @@
+======================================================================
+LAYER SELECTION DOCUMENTATION
+GNR638 Assignment-2 | Layer-Wise Feature Probing
+======================================================================
+
+MODEL: resnet50
+----------------------------------------------------------------------
+  [0] Stem
+       Output shape (C, H, W) : 64 × 112 × 112
+       After GAP dim           : 64
+       Architecture note       : Conv1 7×7 + BN + ReLU + MaxPool. Detects raw edges, colour blobs. 64-ch, 56×56.
+
+  [1] Layer-1 (C2)
+       Output shape (C, H, W) : 256 × 56 × 56
+       After GAP dim           : 256
+       Architecture note       : 3 × Bottleneck residual blocks. Low-level textures and local edges. 256-ch, 56×56.
+
+  [2] Layer-2 (C3)
+       Output shape (C, H, W) : 512 × 28 × 28
+       After GAP dim           : 512
+       Architecture note       : 4 × Bottleneck. Stride-2 downsampling. Mid-level patterns and object parts. 512-ch, 28×28.
+
+  [3] Layer-3 (C4)
+       Output shape (C, H, W) : 1024 × 14 × 14
+       After GAP dim           : 1024
+       Architecture note       : 6 × Bottleneck. Stride-2. High-level part combinations. 1024-ch, 14×14.
+
+  [4] Layer-4 (C5)
+       Output shape (C, H, W) : 2048 × 7 × 7
+       After GAP dim           : 2048
+       Architecture note       : 3 × Bottleneck. Stride-2. Semantic bottleneck; class-discriminative activations. 2048-ch, 7×7.
+
+
+MODEL: densenet121
+----------------------------------------------------------------------
+  [0] DenseBlock-1
+       Output shape (C, H, W) : 64 × 112 × 112
+       After GAP dim           : 64
+       Architecture note       : 6 dense layers + transition conv. Low-level colour / gradient responses. 256-ch, 28×28.
+
+  [1] DenseBlock-2
+       Output shape (C, H, W) : 256 × 56 × 56
+       After GAP dim           : 256
+       Architecture note       : 12 dense layers + transition conv. Textures and simple shapes. 512-ch, 14×14.
+
+  [2] DenseBlock-3
+       Output shape (C, H, W) : 512 × 28 × 28
+       After GAP dim           : 512
+       Architecture note       : 24 dense layers + transition conv. Mid-to-high level part detectors. 1024-ch, 7×7.
+
+  [3] DenseBlock-4
+       Output shape (C, H, W) : 1024 × 14 × 14
+       After GAP dim           : 1024
+       Architecture note       : 16 dense layers; no transition. Final semantic features before global pool. 1024-ch, 7×7.
+
+  [4] Stage-4
+       Output shape (C, H, W) : 1024 × 7 × 7
+       After GAP dim           : 1024
+       Architecture note       : —
+
+
+MODEL: efficientnet_b0
+----------------------------------------------------------------------
+  [0] MBConv-S1
+       Output shape (C, H, W) : 16 × 112 × 112
+       After GAP dim           : 16
+       Architecture note       : First MBConv group (stride-1, expand-ratio=1). Earliest trainable features; low-level edges. 16-ch, 112×112.
+
+  [1] MBConv-S2
+       Output shape (C, H, W) : 24 × 56 × 56
+       After GAP dim           : 24
+       Architecture note       : MBConv-6 with stride-2 downsampling. Simple textures and gradients. 24-ch, 56×56.
+
+  [2] MBConv-S3
+       Output shape (C, H, W) : 40 × 28 × 28
+       After GAP dim           : 40
+       Architecture note       : Depthwise MBConv-6, stride-2, SE attention. Mid-level shapes and local object parts. 40-ch, 28×28.
+
+  [3] MBConv-S4
+       Output shape (C, H, W) : 112 × 14 × 14
+       After GAP dim           : 112
+       Architecture note       : MBConv-6 groups, stride-2. High-level semantics with squeeze-and-excitation. ~112-ch, 14×14.
+
+  [4] MBConv-S5
+       Output shape (C, H, W) : 320 × 7 × 7
+       After GAP dim           : 320
+       Architecture note       : Final MBConv groups before conv_head. Deepest compact semantic representation. ~320-ch, 7×7.
+

@@ -1,0 +1,112 @@
+
+======================================================================
+[STAGE] Loading Configuration
+======================================================================
+
+======================================================================
+[STAGE] Setting Random Seed
+======================================================================
+
+======================================================================
+[STAGE] Preparing Device
+======================================================================
+[INFO] Device: cuda
+
+======================================================================
+[STAGE] Loading Dataset
+======================================================================
+Dataset loaded: 5595 train | 1398 val
+[DONE] Dataset Loaded
+
+======================================================================
+[STAGE] Model: resnet50  |  Strategy: selective_ft
+======================================================================
+[STEP] Building Pretrained Model
+[STEP] Computing Model Complexity
+[INFO] Parameters : 23,569,502
+[INFO] MACs       : 4,130,449,438
+[INFO] FLOPs      : 8,260,898,876
+[STEP] Applying freeze strategy: selective_ft
+[SelectiveFT] Unfrozen ~25.7% of backbone (25.9% total params). Deepest block touched: layer4
+[INFO] Trainable params: 6,096,926 (25.9%)
+[STEP] Training
+
+[selective_ft] Starting training  |  epochs=30  lr=0.001  patience=5
+
+[EarlyStopping] No improvement for 1/5 epoch(s).  Best val_loss: 0.1843
+[EarlyStopping] No improvement for 2/5 epoch(s).  Best val_loss: 0.1843
+[EarlyStopping] No improvement for 1/5 epoch(s).  Best val_loss: 0.1678
+[EarlyStopping] No improvement for 2/5 epoch(s).  Best val_loss: 0.1678
+[EarlyStopping] No improvement for 3/5 epoch(s).  Best val_loss: 0.1678
+[EarlyStopping] No improvement for 4/5 epoch(s).  Best val_loss: 0.1678
+[EarlyStopping] No improvement for 5/5 epoch(s).  Best val_loss: 0.1678
+
+[EarlyStopping] Triggered at epoch 14. Stopping.
+[EarlyStopping] Restored best weights (val_loss=0.1678)
+
+[selective_ft] Done  |  Best epoch: 9  |  Early stopped: True
+[DONE] resnet50 [selective_ft] finished
+
+======================================================================
+[STAGE] Model: densenet121  |  Strategy: selective_ft
+======================================================================
+[STEP] Building Pretrained Model
+[STEP] Computing Model Complexity
+[INFO] Parameters : 6,984,606
+[INFO] MACs       : 2,867,614,238
+[INFO] FLOPs      : 5,735,228,476
+[STEP] Applying freeze strategy: selective_ft
+[SelectiveFT] Unfrozen ~21.3% of backbone (21.6% total params). Deepest block touched: features.denseblock4
+[INFO] Trainable params: 1,512,350 (21.6%)
+[STEP] Training
+
+[selective_ft] Starting training  |  epochs=30  lr=0.001  patience=5
+
+[EarlyStopping] No improvement for 1/5 epoch(s).  Best val_loss: 0.2368
+[EarlyStopping] No improvement for 2/5 epoch(s).  Best val_loss: 0.2368
+[EarlyStopping] No improvement for 1/5 epoch(s).  Best val_loss: 0.2148
+[EarlyStopping] No improvement for 2/5 epoch(s).  Best val_loss: 0.2148
+[EarlyStopping] No improvement for 3/5 epoch(s).  Best val_loss: 0.2148
+[EarlyStopping] No improvement for 4/5 epoch(s).  Best val_loss: 0.2148
+[EarlyStopping] No improvement for 5/5 epoch(s).  Best val_loss: 0.2148
+
+[EarlyStopping] Triggered at epoch 15. Stopping.
+[EarlyStopping] Restored best weights (val_loss=0.2148)
+
+[selective_ft] Done  |  Best epoch: 10  |  Early stopped: True
+[DONE] densenet121 [selective_ft] finished
+
+======================================================================
+[STAGE] Model: efficientnet_b0  |  Strategy: selective_ft
+======================================================================
+[STEP] Building Pretrained Model
+[STEP] Computing Model Complexity
+[INFO] Parameters : 4,045,978
+[INFO] MACs       : 390,865,878
+[INFO] FLOPs      : 781,731,756
+[STEP] Applying freeze strategy: selective_ft
+[SelectiveFT] Unfrozen ~20.2% of backbone (21.0% total params). Deepest block touched: blocks.5
+[INFO] Trainable params: 849,070 (21.0%)
+[STEP] Training
+
+[selective_ft] Starting training  |  epochs=30  lr=0.001  patience=5
+
+[EarlyStopping] No improvement for 1/5 epoch(s).  Best val_loss: 0.2415
+[EarlyStopping] No improvement for 2/5 epoch(s).  Best val_loss: 0.2415
+[EarlyStopping] No improvement for 3/5 epoch(s).  Best val_loss: 0.2415
+[EarlyStopping] No improvement for 1/5 epoch(s).  Best val_loss: 0.2374
+[EarlyStopping] No improvement for 2/5 epoch(s).  Best val_loss: 0.2374
+[EarlyStopping] No improvement for 3/5 epoch(s).  Best val_loss: 0.2374
+[EarlyStopping] No improvement for 4/5 epoch(s).  Best val_loss: 0.2374
+[EarlyStopping] No improvement for 5/5 epoch(s).  Best val_loss: 0.2374
+
+[EarlyStopping] Triggered at epoch 12. Stopping.
+[EarlyStopping] Restored best weights (val_loss=0.2374)
+
+[selective_ft] Done  |  Best epoch: 7  |  Early stopped: True
+[DONE] efficientnet_b0 [selective_ft] finished
+
+======================================================================
+[STAGE] All Models Complete
+======================================================================
+[TIME] 857.05 seconds

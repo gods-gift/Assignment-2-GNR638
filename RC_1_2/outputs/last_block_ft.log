@@ -1,0 +1,118 @@
+
+======================================================================
+[STAGE] Loading Configuration
+======================================================================
+
+======================================================================
+[STAGE] Setting Random Seed
+======================================================================
+
+======================================================================
+[STAGE] Preparing Device
+======================================================================
+[INFO] Device: cuda
+
+======================================================================
+[STAGE] Loading Dataset
+======================================================================
+Dataset loaded: 5595 train | 1398 val
+[DONE] Dataset Loaded
+
+======================================================================
+[STAGE] Model: resnet50  |  Strategy: last_block_ft
+======================================================================
+[STEP] Building Pretrained Model
+[STEP] Computing Model Complexity
+[INFO] Parameters : 23,569,502
+[INFO] MACs       : 4,130,449,438
+[INFO] FLOPs      : 8,260,898,876
+[STEP] Applying freeze strategy: last_block_ft
+[LastBlockFT] Unfrozen: layer4 + classifier. Trainable: 15,026,206 / 23,569,502 (63.8%)
+[INFO] Trainable params: 15,026,206 (63.8%)
+[STEP] Training
+
+[last_block_ft] Starting training  |  epochs=30  lr=0.001  patience=5
+
+[EarlyStopping] No improvement for 1/5 epoch(s).  Best val_loss: 0.2435
+[EarlyStopping] No improvement for 2/5 epoch(s).  Best val_loss: 0.2435
+[EarlyStopping] No improvement for 3/5 epoch(s).  Best val_loss: 0.2435
+[EarlyStopping] No improvement for 4/5 epoch(s).  Best val_loss: 0.2435
+[EarlyStopping] No improvement for 1/5 epoch(s).  Best val_loss: 0.1988
+[EarlyStopping] No improvement for 2/5 epoch(s).  Best val_loss: 0.1988
+[EarlyStopping] No improvement for 3/5 epoch(s).  Best val_loss: 0.1988
+[EarlyStopping] No improvement for 4/5 epoch(s).  Best val_loss: 0.1988
+[EarlyStopping] No improvement for 5/5 epoch(s).  Best val_loss: 0.1988
+
+[EarlyStopping] Triggered at epoch 14. Stopping.
+[EarlyStopping] Restored best weights (val_loss=0.1988)
+
+[last_block_ft] Done  |  Best epoch: 9  |  Early stopped: True
+[DONE] resnet50 [last_block_ft] finished
+
+======================================================================
+[STAGE] Model: densenet121  |  Strategy: last_block_ft
+======================================================================
+[STEP] Building Pretrained Model
+[STEP] Computing Model Complexity
+[INFO] Parameters : 6,984,606
+[INFO] MACs       : 2,867,614,238
+[INFO] FLOPs      : 5,735,228,476
+[STEP] Applying freeze strategy: last_block_ft
+[LastBlockFT] Unfrozen: features.denseblock4 + classifier. Trainable: 2,188,830 / 6,984,606 (31.3%)
+[INFO] Trainable params: 2,188,830 (31.3%)
+[STEP] Training
+
+[last_block_ft] Starting training  |  epochs=30  lr=0.001  patience=5
+
+[EarlyStopping] No improvement for 1/5 epoch(s).  Best val_loss: 0.2710
+[EarlyStopping] No improvement for 1/5 epoch(s).  Best val_loss: 0.2426
+[EarlyStopping] No improvement for 1/5 epoch(s).  Best val_loss: 0.2413
+[EarlyStopping] No improvement for 2/5 epoch(s).  Best val_loss: 0.2413
+[EarlyStopping] No improvement for 3/5 epoch(s).  Best val_loss: 0.2413
+[EarlyStopping] No improvement for 4/5 epoch(s).  Best val_loss: 0.2413
+[EarlyStopping] No improvement for 1/5 epoch(s).  Best val_loss: 0.2264
+[EarlyStopping] No improvement for 2/5 epoch(s).  Best val_loss: 0.2264
+[EarlyStopping] No improvement for 3/5 epoch(s).  Best val_loss: 0.2264
+[EarlyStopping] No improvement for 4/5 epoch(s).  Best val_loss: 0.2264
+[EarlyStopping] No improvement for 5/5 epoch(s).  Best val_loss: 0.2264
+
+[EarlyStopping] Triggered at epoch 17. Stopping.
+[EarlyStopping] Restored best weights (val_loss=0.2264)
+
+[last_block_ft] Done  |  Best epoch: 12  |  Early stopped: True
+[DONE] densenet121 [last_block_ft] finished
+
+======================================================================
+[STAGE] Model: efficientnet_b0  |  Strategy: last_block_ft
+======================================================================
+[STEP] Building Pretrained Model
+[STEP] Computing Model Complexity
+[INFO] Parameters : 4,045,978
+[INFO] MACs       : 390,865,878
+[INFO] FLOPs      : 781,731,756
+[STEP] Applying freeze strategy: last_block_ft
+[LastBlockFT] Unfrozen: blocks.6 + classifier. Trainable: 755,662 / 4,045,978 (18.7%)
+[INFO] Trainable params: 755,662 (18.7%)
+[STEP] Training
+
+[last_block_ft] Starting training  |  epochs=30  lr=0.001  patience=5
+
+[EarlyStopping] No improvement for 1/5 epoch(s).  Best val_loss: 0.2669
+[EarlyStopping] No improvement for 2/5 epoch(s).  Best val_loss: 0.2669
+[EarlyStopping] No improvement for 3/5 epoch(s).  Best val_loss: 0.2669
+[EarlyStopping] No improvement for 1/5 epoch(s).  Best val_loss: 0.2664
+[EarlyStopping] No improvement for 2/5 epoch(s).  Best val_loss: 0.2664
+[EarlyStopping] No improvement for 3/5 epoch(s).  Best val_loss: 0.2664
+[EarlyStopping] No improvement for 4/5 epoch(s).  Best val_loss: 0.2664
+[EarlyStopping] No improvement for 5/5 epoch(s).  Best val_loss: 0.2664
+
+[EarlyStopping] Triggered at epoch 14. Stopping.
+[EarlyStopping] Restored best weights (val_loss=0.2664)
+
+[last_block_ft] Done  |  Best epoch: 9  |  Early stopped: True
+[DONE] efficientnet_b0 [last_block_ft] finished
+
+======================================================================
+[STAGE] All Models Complete
+======================================================================
+[TIME] 939.37 seconds

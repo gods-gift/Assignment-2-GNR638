@@ -1,0 +1,323 @@
+{
+    "model": "resnet50",
+    "stage": "selective_ft",
+    "complexity": {
+        "params": 23569502,
+        "macs": 4130449438,
+        "flops": 8260898876
+    },
+    "param_stats": {
+        "total_params": 23569502,
+        "trainable_params": 6096926,
+        "pct_unfrozen": 25.87,
+        "unfrozen_layer_names": [
+            "layer4.0.conv1.weight",
+            "layer4.0.bn1.weight",
+            "layer4.0.bn1.bias",
+            "layer4.0.conv2.weight",
+            "layer4.0.bn2.weight",
+            "layer4.0.bn2.bias",
+            "layer4.0.conv3.weight",
+            "layer4.0.bn3.weight",
+            "layer4.0.bn3.bias",
+            "layer4.0.downsample.0.weight"
+        ],
+        "unfrozen_backbone_pct": 25.67
+    },
+    "history": [
+        {
+            "epoch": 0,
+            "train_loss": 1.8467650250026157,
+            "train_acc": 0.5949955317247543,
+            "val_loss": 0.5995448658412154,
+            "val_acc": 0.8505007153075823,
+            "grad_norms": {
+                "layer4.0.bn2.weight": 0.014165608353380646,
+                "layer4.0.bn2.bias": 0.009895825837073581,
+                "layer4.0.bn1.weight": 0.035415367297828196,
+                "layer4.0.conv3.weight": 0.10018355633531298,
+                "fc.bias": 0.14908905242170606,
+                "fc.weight": 1.140910290649959,
+                "layer4.0.conv1.weight": 0.10165585837193898,
+                "layer4.0.conv2.weight": 0.08455948777496815,
+                "layer4.0.bn3.bias": 0.026295080493603434,
+                "layer4.0.downsample.0.weight": 0.10874481322509902,
+                "layer4.0.bn1.bias": 0.020244328289159706,
+                "layer4.0.bn3.weight": 0.047798716644091264
+            }
+        },
+        {
+            "epoch": 1,
+            "train_loss": 0.3917956412690026,
+            "train_acc": 0.8988382484361037,
+            "val_loss": 0.29300850189544936,
+            "val_acc": 0.9105865522174535,
+            "grad_norms": {
+                "layer4.0.bn2.weight": 0.0160987593925425,
+                "layer4.0.bn2.bias": 0.010364019338573728,
+                "layer4.0.bn1.weight": 0.041359304913452695,
+                "layer4.0.conv3.weight": 0.12146785003798348,
+                "fc.bias": 0.07902175043310437,
+                "fc.weight": 0.7798620782579695,
+                "layer4.0.conv1.weight": 0.1293189822775977,
+                "layer4.0.conv2.weight": 0.1069423603798662,
+                "layer4.0.bn3.bias": 0.02538937833160162,
+                "layer4.0.downsample.0.weight": 0.12768796605723245,
+                "layer4.0.bn1.bias": 0.023253618787441935,
+                "layer4.0.bn3.weight": 0.05165064941559519
+            }
+        },
+        {
+            "epoch": 2,
+            "train_loss": 0.1964848202254091,
+            "train_acc": 0.9479892761394102,
+            "val_loss": 0.21483344008976762,
+            "val_acc": 0.9356223175965666,
+            "grad_norms": {
+                "layer4.0.bn2.weight": 0.014833549857139588,
+                "layer4.0.bn2.bias": 0.009102439953546438,
+                "layer4.0.bn1.weight": 0.03905434741505555,
+                "layer4.0.conv3.weight": 0.12127633999500956,
+                "fc.bias": 0.05424775731350694,
+                "fc.weight": 0.5836385001455034,
+                "layer4.0.conv1.weight": 0.13054006648915153,
+                "layer4.0.conv2.weight": 0.11564615973404475,
+                "layer4.0.bn3.bias": 0.021460648120513983,
+                "layer4.0.downsample.0.weight": 0.12919888424021858,
+                "layer4.0.bn1.bias": 0.021826462729700975,
+                "layer4.0.bn3.weight": 0.04462464159088475
+            }
+        },
+        {
+            "epoch": 3,
+            "train_loss": 0.12628120601177215,
+            "train_acc": 0.9672922252010724,
+            "val_loss": 0.19107605995271693,
+            "val_acc": 0.9456366237482118,
+            "grad_norms": {
+                "layer4.0.bn2.weight": 0.013103046737877386,
+                "layer4.0.bn2.bias": 0.008066504067475243,
+                "layer4.0.bn1.weight": 0.03487340813502669,
+                "layer4.0.conv3.weight": 0.1188580884890897,
+                "fc.bias": 0.04126805326236146,
+                "fc.weight": 0.45811056575604847,
+                "layer4.0.conv1.weight": 0.12598328290241106,
+                "layer4.0.conv2.weight": 0.12198652998677322,
+                "layer4.0.bn3.bias": 0.018573262841839876,
+                "layer4.0.downsample.0.weight": 0.1324384953720229,
+                "layer4.0.bn1.bias": 0.019571499728730745,
+                "layer4.0.bn3.weight": 0.03853378714727504
+            }
+        },
+        {
+            "epoch": 4,
+            "train_loss": 0.09614893610988344,
+            "train_acc": 0.9742627345844505,
+            "val_loss": 0.1843452020548284,
+            "val_acc": 0.9463519313304721,
+            "grad_norms": {
+                "layer4.0.bn2.weight": 0.012299715927802025,
+                "layer4.0.bn2.bias": 0.007507423680674817,
+                "layer4.0.bn1.weight": 0.03408343822562269,
+                "layer4.0.conv3.weight": 0.12054491186248405,
+                "fc.bias": 0.03642283809770431,
+                "fc.weight": 0.392221036617245,
+                "layer4.0.conv1.weight": 0.1295714626780578,
+                "layer4.0.conv2.weight": 0.13002223577882563,
+                "layer4.0.bn3.bias": 0.017609394482736077,
+                "layer4.0.downsample.0.weight": 0.14061339063835995,
+                "layer4.0.bn1.bias": 0.019314897532042647,
+                "layer4.0.bn3.weight": 0.03584284879267216
+            }
+        },
+        {
+            "epoch": 5,
+            "train_loss": 0.06975748983877046,
+            "train_acc": 0.9824843610366398,
+            "val_loss": 0.21220964780712331,
+            "val_acc": 0.9377682403433476,
+            "grad_norms": {
+                "layer4.0.bn2.weight": 0.011123067105322012,
+                "layer4.0.bn2.bias": 0.006517279194002705,
+                "layer4.0.bn1.weight": 0.03139675164329154,
+                "layer4.0.conv3.weight": 0.11802773662975856,
+                "fc.bias": 0.030710016451776026,
+                "fc.weight": 0.34327619148152216,
+                "layer4.0.conv1.weight": 0.12501202531158925,
+                "layer4.0.conv2.weight": 0.12932792096265724,
+                "layer4.0.bn3.bias": 0.015685363007443293,
+                "layer4.0.downsample.0.weight": 0.14171978840870517,
+                "layer4.0.bn1.bias": 0.017381746448310358,
+                "layer4.0.bn3.weight": 0.03266825505399278
+            }
+        },
+        {
+            "epoch": 6,
+            "train_loss": 0.07142117772783552,
+            "train_acc": 0.979982126899017,
+            "val_loss": 0.21152370401912116,
+            "val_acc": 0.9370529327610873,
+            "grad_norms": {
+                "layer4.0.bn2.weight": 0.011947317620672818,
+                "layer4.0.bn2.bias": 0.00706095856747457,
+                "layer4.0.bn1.weight": 0.03371945748039122,
+                "layer4.0.conv3.weight": 0.13631287350984556,
+                "fc.bias": 0.030848144700617662,
+                "fc.weight": 0.34364634544721673,
+                "layer4.0.conv1.weight": 0.14494939557941897,
+                "layer4.0.conv2.weight": 0.15127931211143733,
+                "layer4.0.bn3.bias": 0.01685901021119207,
+                "layer4.0.downsample.0.weight": 0.17550080163138254,
+                "layer4.0.bn1.bias": 0.018418605835177005,
+                "layer4.0.bn3.weight": 0.03440653780608305
+            }
+        },
+        {
+            "epoch": 7,
+            "train_loss": 0.06771630950272084,
+            "train_acc": 0.9792672028596962,
+            "val_loss": 0.17271523164923896,
+            "val_acc": 0.9477825464949928,
+            "grad_norms": {
+                "layer4.0.bn2.weight": 0.01160961578018032,
+                "layer4.0.bn2.bias": 0.0068426651059417054,
+                "layer4.0.bn1.weight": 0.031668106523741565,
+                "layer4.0.conv3.weight": 0.1405855671928397,
+                "fc.bias": 0.029722703512358877,
+                "fc.weight": 0.33080088374870165,
+                "layer4.0.conv1.weight": 0.14704440657847695,
+                "layer4.0.conv2.weight": 0.1527359275918986,
+                "layer4.0.bn3.bias": 0.017145993340028715,
+                "layer4.0.downsample.0.weight": 0.18743271694917765,
+                "layer4.0.bn1.bias": 0.017341705408013827,
+                "layer4.0.bn3.weight": 0.034776755554069366
+            }
+        },
+        {
+            "epoch": 8,
+            "train_loss": 0.06866003377096994,
+            "train_acc": 0.9806970509383378,
+            "val_loss": 0.16781169443856925,
+            "val_acc": 0.9477825464949928,
+            "grad_norms": {
+                "layer4.0.bn2.weight": 0.011095552924089133,
+                "layer4.0.bn2.bias": 0.006617190221856748,
+                "layer4.0.bn1.weight": 0.0305288477308516,
+                "layer4.0.conv3.weight": 0.14261431754699774,
+                "fc.bias": 0.028965424320527487,
+                "fc.weight": 0.3174095328577927,
+                "layer4.0.conv1.weight": 0.15074779068785055,
+                "layer4.0.conv2.weight": 0.15411751311804567,
+                "layer4.0.bn3.bias": 0.016823099151785884,
+                "layer4.0.downsample.0.weight": 0.20213097919310843,
+                "layer4.0.bn1.bias": 0.016897663134815437,
+                "layer4.0.bn3.weight": 0.03331230046493667
+            }
+        },
+        {
+            "epoch": 9,
+            "train_loss": 0.05323804912822587,
+            "train_acc": 0.9867739052725648,
+            "val_loss": 0.18175686859864404,
+            "val_acc": 0.9427753934191703,
+            "grad_norms": {
+                "layer4.0.bn2.weight": 0.009721575253643096,
+                "layer4.0.bn2.bias": 0.005691693358821795,
+                "layer4.0.bn1.weight": 0.027244030135417624,
+                "layer4.0.conv3.weight": 0.12735127356435572,
+                "fc.bias": 0.024515860141254963,
+                "fc.weight": 0.27177592422280994,
+                "layer4.0.conv1.weight": 0.13908237550407648,
+                "layer4.0.conv2.weight": 0.1336428558773228,
+                "layer4.0.bn3.bias": 0.014976459798136992,
+                "layer4.0.downsample.0.weight": 0.18488747566406216,
+                "layer4.0.bn1.bias": 0.01488500505020576,
+                "layer4.0.bn3.weight": 0.029986742764179196
+            }
+        },
+        {
+            "epoch": 10,
+            "train_loss": 0.05692985368626458,
+            "train_acc": 0.9830205540661304,
+            "val_loss": 0.18081149585883727,
+            "val_acc": 0.9492131616595136,
+            "grad_norms": {
+                "layer4.0.bn2.weight": 0.0105834425676481,
+                "layer4.0.bn2.bias": 0.006147231125339334,
+                "layer4.0.bn1.weight": 0.02845399271896375,
+                "layer4.0.conv3.weight": 0.14445054710975716,
+                "fc.bias": 0.026735584558253842,
+                "fc.weight": 0.29872283168137076,
+                "layer4.0.conv1.weight": 0.15455438693985343,
+                "layer4.0.conv2.weight": 0.14995676496731383,
+                "layer4.0.bn3.bias": 0.016517440137852515,
+                "layer4.0.downsample.0.weight": 0.21537392231502703,
+                "layer4.0.bn1.bias": 0.015383041504038764,
+                "layer4.0.bn3.weight": 0.03319525329529175
+            }
+        },
+        {
+            "epoch": 11,
+            "train_loss": 0.0517921596126897,
+            "train_acc": 0.9826630920464701,
+            "val_loss": 0.20285931193608453,
+            "val_acc": 0.9449213161659513,
+            "grad_norms": {
+                "layer4.0.bn2.weight": 0.010090750416690882,
+                "layer4.0.bn2.bias": 0.005882543880392665,
+                "layer4.0.bn1.weight": 0.027796606906756227,
+                "layer4.0.conv3.weight": 0.14057541654312186,
+                "fc.bias": 0.024643556367872018,
+                "fc.weight": 0.2761298622403826,
+                "layer4.0.conv1.weight": 0.1536602341809443,
+                "layer4.0.conv2.weight": 0.14233171504123934,
+                "layer4.0.bn3.bias": 0.016065085746813566,
+                "layer4.0.downsample.0.weight": 0.21707362992689014,
+                "layer4.0.bn1.bias": 0.014849049533118627,
+                "layer4.0.bn3.weight": 0.032154728114671474
+            }
+        },
+        {
+            "epoch": 12,
+            "train_loss": 0.05002671272094761,
+            "train_acc": 0.9849865951742627,
+            "val_loss": 0.2103585901416161,
+            "val_acc": 0.9427753934191703,
+            "grad_norms": {
+                "layer4.0.bn2.weight": 0.009983008252789399,
+                "layer4.0.bn2.bias": 0.00580356647784356,
+                "layer4.0.bn1.weight": 0.026142851148865054,
+                "layer4.0.conv3.weight": 0.14305474575608967,
+                "fc.bias": 0.023768361060480987,
+                "fc.weight": 0.26612290910844294,
+                "layer4.0.conv1.weight": 0.15626027518883348,
+                "layer4.0.conv2.weight": 0.1425516277285559,
+                "layer4.0.bn3.bias": 0.01603639464592561,
+                "layer4.0.downsample.0.weight": 0.22712188993713686,
+                "layer4.0.bn1.bias": 0.014170959895210607,
+                "layer4.0.bn3.weight": 0.031500541328984714
+            }
+        },
+        {
+            "epoch": 13,
+            "train_loss": 0.04391928908814277,
+            "train_acc": 0.9880250223413762,
+            "val_loss": 0.26264754111285915,
+            "val_acc": 0.9449213161659513,
+            "grad_norms": {
+                "layer4.0.bn2.weight": 0.008900085227297886,
+                "layer4.0.bn2.bias": 0.005184841854913559,
+                "layer4.0.bn1.weight": 0.023947691068252813,
+                "layer4.0.conv3.weight": 0.128500594055014,
+                "fc.bias": 0.021136639025727554,
+                "fc.weight": 0.23409404817968607,
+                "layer4.0.conv1.weight": 0.14921140720003417,
+                "layer4.0.conv2.weight": 0.12656430738312857,
+                "layer4.0.bn3.bias": 0.01452329115908859,
+                "layer4.0.downsample.0.weight": 0.20883730324251312,
+                "layer4.0.bn1.bias": 0.013113207629815276,
+                "layer4.0.bn3.weight": 0.02877205161776926
+            }
+        }
+    ]
+}

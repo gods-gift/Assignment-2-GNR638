@@ -1,0 +1,13 @@
+Generating cross-strategy comparison plots...
+
+  [resnet50]
+    ✓ convergence_comparison.png
+    ✓ accuracy_vs_unfrozen.png
+  [densenet121]
+    ✓ convergence_comparison.png
+    ✓ accuracy_vs_unfrozen.png
+  [efficientnet_b0]
+    ✓ convergence_comparison.png
+    ✓ accuracy_vs_unfrozen.png
+
+Saved to: ./outputs/plots/comparison/
